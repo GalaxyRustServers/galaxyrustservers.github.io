@@ -37,17 +37,6 @@ client.connect 91.229.114.90:28048
 
 ---
 
-## ⚡ Deployment to GitHub Pages
-
-To host this landing page live using GitHub Pages:
-
-1. Push all repository files (`index.html`, `css/style.css`, and images) to your primary branch (`main`).
-2. Go to **Settings** > **Pages** in your GitHub repository.
-3. Set the **Source** branch to `main` and root `/`.
-4. Click **Save**. Your site will be live at `https://<your-username>.github.io/<your-repo-name>/`.
-
----
-
 ## 📜 License
 
 Distributed under the MIT License. See `LICENSE` for details.
