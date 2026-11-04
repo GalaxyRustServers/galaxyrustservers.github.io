@@ -37,21 +37,6 @@ client.connect 91.229.114.90:28048
 
 ---
 
-## 📁 Repository Structure
-
-```text
-.
-├── index.html                  # Main responsive landing page
-├── css/
-│   └── style.css               # Custom sci-fi glassmorphism & glow styles
-├── Galaxy_PFP_v1textured_2.jpg # Brand logo avatar
-├── Rust_GalaxyWtext_3.jpg     # Hero banner artwork
-├── README.md                   # Repository documentation
-└── LICENSE                     # MIT License file
-```
-
----
-
 ## ⚡ Deployment to GitHub Pages
 
 To host this landing page live using GitHub Pages:
