@@ -2,7 +2,7 @@
 
 Official repository hosting the landing page assets, documentation, and live status dashboard for **[US] GALAXY 2X PVE MONTHLY** Rust server.
 
-![Galaxy Rust Banner](images\banner.png)
+![Galaxy Rust Banner](https://github.com/GalaxyRustServers/galaxyrustservers.github.io/blob/e27f2133598fcbf594496c3b4660e22012d0a164/images/banner.png)
 
 ---
 
