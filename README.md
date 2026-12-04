@@ -1,4 +1,4 @@
-# 🛰️ Galaxy Rust PVE Server — Website & Repository
+# 🛰️ Galaxy Rust PVE Server
 
 Official repository hosting the landing page assets, documentation, and live status dashboard for **[US] GALAXY 2X PVE MONTHLY** Rust server.
 
